@@ -1,0 +1,21 @@
+1. criar o diretório do projeto
+
+2. transformar diretório em projeto Node.js
+	2.1 npm init
+	2.2 preencher o arquivo package.json -> entry point: index.html
+
+3. adicionar a dependência server
+	3.1 npm i serve --save
+	3.2 escrever o script server
+
+4. criar a escritura de pastas do projeto
+	4.1 css/style.css
+	4.2 images -> armazena imagens do projeto
+	4.3 js -> armazena os scripts do projeto
+	4.4 favicon.ico -> ícone do site
+	4.5 index.html -> ponto de start da aplicação
+	4.6 manifest.json -> guarda as configurações da pwa
+	4.7 sw.js (ServiceWorker) -> disponhe app offline e permite instalação
+
+5. execução
+	5.1 npm run serve
